@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helper so body uses Tailwind resets */
+html, body, #root {
+  height: 100%;
+}

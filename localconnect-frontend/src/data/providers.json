@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "Ravi's Plumbing",
+    "category": "plumber",
+    "lat": 28.9465,
+    "lng": 79.5236,
+    "rating": 4.6
+  },
+  {
+    "id": "2",
+    "name": "Asha Electric Works",
+    "category": "electrician",
+    "lat": 28.9476,
+    "lng": 79.525,
+    "rating": 4.3
+  },
+  {
+    "id": "3",
+    "name": "Green Garden Services",
+    "category": "gardener",
+    "lat": 28.9481,
+    "lng": 79.5215,
+    "rating": 4.8
+  }
+]
