@@ -31,10 +31,10 @@ coverage/
 *.lcov
 
 # React / Vite specific
-frontend/.vite/
-frontend/.next/
-frontend/.cache/
-frontend/.eslintcache
+localconnect-frontend/.vite/
+localconnect-frontend/.next/
+localconnect-frontend/.cache/
+localconnect-frontend/.eslintcache
 
 # Logs and lock files
 *.lock
@@ -42,7 +42,7 @@ frontend/.eslintcache
 *.seed
 *.tgz
 
-# Backend specific
-backend/uploads/
-backend/temp/
-backend/logs/
+# localconnect-backend specific
+localconnect-backend/uploads/
+localconnect-backend/temp/
+localconnect-backend/logs/
